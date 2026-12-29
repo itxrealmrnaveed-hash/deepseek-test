@@ -1,0 +1,8 @@
+nteck/
+├── index.html
+├── services.html
+├── work.html
+├── about.html
+├── contact.html
+└── assets/
+    └── style.css   (مشترکہ CSS)

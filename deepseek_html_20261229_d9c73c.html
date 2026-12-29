@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — NTECK</title>
+<meta name="description" content="Contact NTECK via WhatsApp or email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="bar">
+  <a class="logo" href="index.html">NTECK.</a>
+  <div class="pill">
+    <a href="work.html">Work</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+  <a class="btn" href="#contact-form">Message us</a>
+</nav>
+
+<header class="page-head">
+  <div class="w">
+    <p class="crumb">Home / Contact</p>
+    <h1>Let's <span class="m">talk</span>.</h1>
+    <p>Tell us what you need. We reply with a clear plan, a fair price and a realistic timeline.</p>
+  </div>
+</header>
+
+<section class="w" style="padding-block:40px 80px">
+  <div class="contact-grid">
+    <a class="contact-link" href="https://wa.me/923297203490?text=Hi%20NTECK%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">
+      <span class="ico">W</span>
+      <span class="txt">WhatsApp<small>+92 329 7203490 — fastest reply</small></span>
+    </a>
+    <a class="contact-link" href="mailto:itxrealmrnaveed@gmail.com?subject=Project%20inquiry%20for%20NTECK">
+      <span class="ico">@</span>
+      <span class="txt">Email<small>itxrealmrnaveed@gmail.com — for longer briefs</small></span>
+    </a>
+  </div>
+
+  <div class="dummy-note"><b>DUMMY NOTE:</b> The form below has no backend yet. Wire it to Formspree, Web3Forms or a small serverless function when you're ready. Until then, WhatsApp is the fastest way to reach us.</div>
+
+  <form class="contact-form" id="contact-form" onsubmit="event.preventDefault();alert('Form is a placeholder. Please use WhatsApp or email for now.');">
+    <div>
+      <label style="display:block;font:600 .7rem monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px">Your name</label>
+      <input type="text" name="name" placeholder="e.g. Ahmed" required>
+    </div>
+    <div>
+      <label style="display:block;font:600 .7rem monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px">Email or WhatsApp</label>
+      <input type="text" name="contact" placeholder="you@example.com or +92 3XX XXXXXXX" required>
+    </div>
+    <div>
+      <label style="display:block;font:600 .7rem monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px">What do you need?</label>
+      <textarea name="message" placeholder="Tell us about your project, timeline, budget range if you have one." required></textarea>
+    </div>
+    <button type="submit" class="btn btn-acid">Send message →</button>
+  </form>
+</section>
+
+<section class="w" style="padding:0 18px 80px">
+  <p class="label">FAQ</p>
+  <h2 style="text-align:center;font-size:clamp(2rem,6vw,3.6rem);margin-bottom:10px">Common <span class="m" style="color:#2f7bff">questions</span>.</h2>
+  <div class="faq">
+    <details>
+      <summary>How fast do you reply?</summary>
+      <p>Usually within a few hours on WhatsApp, and within 24 hours on email.</p>
+    </details>
+    <details>
+      <summary>Do you work with clients outside Pakistan?</summary>
+      <p>Yes. We work remotely with clients anywhere — messages, calls and shared files are enough.</p>
+    </details>
+    <details>
+      <summary>Can I start with a small project?</summary>
+      <p>Absolutely. Most of our best work starts with one small, clear deliverable.</p>
+    </details>
+    <details>
+      <summary>What do you need from me to start?</summary>
+      <p>A short brief: what you do, who your customers are, and what you want the site or workflow to do.</p>
+    </details>
+    <details>
+      <summary>Do you offer ongoing support?</summary>
+      <p>Yes — a monthly retainer is available after the initial project. Details on request.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="w" id="contact" style="padding-block:70px 24px">
+  <div class="foot">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="big">NTECK.</div>
+</footer>
+</body>
+</html>

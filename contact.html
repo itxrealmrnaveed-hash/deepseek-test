@@ -42,9 +42,8 @@
     </a>
   </div>
 
-  <div class="dummy-note"><b>DUMMY NOTE:</b> The form below has no backend yet. Wire it to Formspree, Web3Forms or a small serverless function when you're ready. Until then, WhatsApp is the fastest way to reach us.</div>
 
-  <form class="contact-form" id="contact-form" onsubmit="event.preventDefault();alert('Form is a placeholder. Please use WhatsApp or email for now.');">
+  <form class="contact-form" id="contact-form" onsubmit="event.preventDefault();var f=this.elements;location.href='https://wa.me/923297203490?text='+encodeURIComponent('Hi NTECK, I am '+this.querySelector('[name=name]').value+' ('+f['contact'].value+'). '+f['message'].value)">
     <div>
       <label style="display:block;font:600 .7rem monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px">Your name</label>
       <input type="text" name="name" placeholder="e.g. Ahmed" required>
@@ -57,7 +56,7 @@
       <label style="display:block;font:600 .7rem monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:8px">What do you need?</label>
       <textarea name="message" placeholder="Tell us about your project, timeline, budget range if you have one." required></textarea>
     </div>
-    <button type="submit" class="btn btn-acid">Send message →</button>
+    <button type="submit" class="btn btn-acid">Continue on WhatsApp →</button>
   </form>
 </section>
 
